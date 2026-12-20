@@ -1,4 +1,4 @@
-# Hey 👋, What's up?
+# Hey, What's up?
 
 I'm **Shreya Mohan**, a student and aspiring developer passionate about building creative, responsive and user-friendly digital experiences.
 
